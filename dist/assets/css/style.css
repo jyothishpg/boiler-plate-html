@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+}
+
+.header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 99;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+}
+.header .navbar-nav .nav-item .nav-link {
+  color: #fff;
+  padding: 25px 16px;
+}
+.header .navbar-brand {
+  color: #fff;
+  margin-left: 16px;
+}
+
+.inner-banner img {
+  width: 100%;
+}
+/*# sourceMappingURL=style.css.map */
