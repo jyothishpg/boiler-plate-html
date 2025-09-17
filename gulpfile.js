@@ -82,7 +82,7 @@ export function serve(done) {
   gulp.watch("src/partials/**/*.html", html);
   gulp.watch("src/assets/scss/**/*.scss", styles);
   gulp.watch("src/assets/css/**/*.css", assets);
-  gulp.watch("src/assets/js/**/*.js", assets);
+  // gulp.watch("src/assets/js/**/*.js", assets);
   gulp.watch("src/assets/images/**/*", assets);
   gulp.watch("src/assets/fonts/**/*", assets);
 
