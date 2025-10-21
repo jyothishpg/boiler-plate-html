@@ -40,3 +40,7 @@ body {
 .flag-icon {
   width: 20px;
 }
+body.arabic {
+  direction: rtl;
+  font-family: "Amiri", serif;
+}
